@@ -1,0 +1,292 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.navbar{
+    padding: 10px 80px;
+    background-color: black !important;
+}
+
+.collapse{
+    margin-left: 40px;
+}
+
+.navbar-nav{
+    gap: 10px;
+}
+
+.nav-item{
+    display: flex;
+    align-items: center;
+}
+
+.nav-link{
+    color: white !important;
+    border-radius: 20px !important;
+    border: 1px solid transparent !important;
+    transition: all .3s !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+
+}
+.nav-link:hover{
+    color: white !important;
+    border-color: grey !important;
+}
+.nav-item button{
+    padding: 10px 20px;
+    border-radius: 20px;
+    border-color: transparent;
+    border: 1px solid grey;
+
+}
+
+#orderNowBtn{
+    background-color: rgba(255, 0,0, 0.7);
+    border-color:rgba(255, 0,0, 0.7);
+}
+
+/* .carousel-item{
+    height: 500px;
+} */
+.carousel-indicators button{
+    background-color: white !important;
+    height: 4px;
+}
+
+.cardDiv{
+    padding: 40px 50px;
+    background-color: black !important;
+}
+.maindiv h2 span ,.restaurantsDiv h2{
+    font-size: 50px;
+
+}
+.maindiv h2,.restaurantsDiv h2{
+    line-height: 50px;
+}
+
+.cardMainDiv {
+    padding: 20px 120px;
+    justify-content: space-between;
+}
+
+.cardDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cardImg {
+    height: 150px;
+    background-color: white;
+    padding: 0 20px;
+    border-radius: 5px;
+}
+
+.cardImg img {
+    object-fit: contain;
+}
+.cardDiv button {
+    width: 50%;
+    margin: 10px auto;
+    background-color: transparent;
+    border: 1px solid gray;
+    padding: 8px 0;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.restaurantMainDiv {
+    padding: 50px 40px;
+}
+
+.cityName {
+    color: red;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.detailDiv h3 span {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.addressPara, .callDetail {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.cityDiv {
+    justify-content: space-evenly;
+    padding: 20px 40px;
+    margin: 20px 0;
+}
+
+.cityDiv .detailDiv button  {
+    background-color: transparent;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border: 1px solid gray;
+    transition: all .5s;
+}
+
+.cityDiv .detailDiv button:hover {
+    background-color: gray;
+}
+
+.cityDiv .detailDiv button img {
+    width: 20px;
+}
+
+.cityDiv .imgDiv img {
+    object-fit: contain;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.cityDiv .detailMainDiv {
+    display: flex;
+    align-items: center;
+}
+
+
+
+.expressMainDiv {
+    background-color: black !important;
+    padding: 50px 40px;
+}
+
+.expressHeadDiv h2 span {
+    font-size: 48px;
+}
+
+.expressMainDiv .cardMainDiv .imgDiv img {
+    width: 100%;
+    height: 100%;
+}
+
+.expressMainDiv .cardMainDiv .detailMainDiv .detailDiv {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.expressMainDiv .cardMainDiv .detailMainDiv .detailDiv p {
+    margin-bottom: 0;
+}
+
+.expressName {
+    color: red;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.expressHeading {
+    font-size: 22px;
+}
+
+.expressHeading span {
+    font-size: 30px;
+}
+
+.expressMainDiv .detailDiv button {
+    background-color: transparent;
+    border-radius: 20px;
+    border: 1px solid gray;
+    display: flex;
+    gap: 15px;
+    padding: 10px 20px;
+    justify-content: center;
+    width: fit-content;
+    margin: auto;
+}
+
+.expressMainDiv .detailDiv button img {
+    width: 25px;
+}
+
+.footer{
+    margin-top: 70px !important;
+    background-color: black !important;
+    color: white !important;
+}
+
+.footer-link{
+    text-decoration-line: none;
+    color: white;
+}
+
+.main-copyright{
+    display: flex;
+    
+}
+
+
+.card-deck{
+    display: flex;
+}
+
+@media (max-width: 991px) {
+    .collapse {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .cardMainDiv {
+        justify-content: center;
+        padding: 20px 50px;
+
+    }
+
+    .cardDiv {
+        margin: 10px 0;
+    }
+    .cityDiv {
+        padding: 20px 20px;
+        gap: 15px;
+    }
+    
+    .cityDiv .detailMainDiv {
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .carousel-item img {
+        height: 400px;
+    }
+
+    .firstCardDiv,
+    .restaurantMainDiv {
+        padding: 50px 20px;
+
+    }
+}
+
+@media (max-width: 320px) {
+    .navbar-brand img {
+        width: 100px;
+    }
+
+    .carousel-item img {
+        height: 300px;
+    }
+
+    .cardMainDiv {
+        padding: 20px 0;
+    }
+}
+
